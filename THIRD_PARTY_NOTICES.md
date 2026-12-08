@@ -7,39 +7,45 @@
 
 ---
 
-## 一、沿用自早期公开 J2ME / Java 移植版（洛迦 Java 版）
-## 1. Reused from the early public J2ME / Java port (Luojia Java CS)
+## 一、沿用自诺基亚公开 J2ME 移植版 CS16-NOKIA
+## 1. Reused from the public Nokia J2ME port CS16-NOKIA
 
-下列资源在本移植中沿用自该公开 Java/J2ME 版本，模型网格、贴图与采样的版权归原作者所有：
-The following assets are reused from that public Java/J2ME port; copyright of the meshes, textures and samples belongs to the original authors.
+- 原项目 / Upstream project：**CS16-NOKIA**
+- 原作者 / Author：**tazhibramazanov**
+- 原仓库 / Upstream repo：https://github.com/tazhibramazanov/cs16-NOKIA
+- 运行平台 / Target：诺基亚 E52 / E72 等 Symbian S60 第三版按键机（J2ME / Java 与 Symbian C++ 双版本）
+- 说明 / Note：该上游仓库本身也只公开引擎代码、转换器与服务器，游戏资源（地图、模型、音效、贴图）版权归 Valve，需自备正版 CS 1.6。
+
+下列资源在本 WM 移植中沿用自该公开版本（模型网格、动画、贴图与采样整理格式），相关版权归原作者与 Valve 所有：
+The following assets are reused from that public port (meshes, animations, textures and sample packaging); copyright belongs to the original author and to Valve.
 
 ### 1.1 人物模型 / Player models
 | 文件 / File | 内容 / Content | 来源 / Source |
 |---|---|---|
-| `sprites/pl_ct.m3` | 反恐精英（CT）人物网格 / CT player mesh | 洛迦 Java 版 / Luojia Java CS |
-| `sprites/pl_t.m3` | 恐怖分子（T）人物网格 / T player mesh | 洛迦 Java 版 / Luojia Java CS |
-| `sprites/pl_ct.a3`、`sprites/pl_t.a3` | 人物动画数据 / Player animation data | 洛迦 Java 版 / Luojia Java CS |
-| `sprites/mdltex.bin` | 人物模型贴图集 / Player model texture atlas | 洛迦 Java 版 / Luojia Java CS |
-| `sprites/bot_ct.raw`、`sprites/bot_t.raw` | 机器人阵营贴图 / Bot faction sprites | 洛迦 Java 版 / Luojia Java CS |
+| `sprites/pl_ct.m3` | 反恐精英（CT）人物网格 / CT player mesh | CS16-NOKIA（tazhibramazanov） |
+| `sprites/pl_t.m3` | 恐怖分子（T）人物网格 / T player mesh | CS16-NOKIA（tazhibramazanov） |
+| `sprites/pl_ct.a3`、`sprites/pl_t.a3` | 人物动画数据 / Player animation data | CS16-NOKIA（tazhibramazanov） |
+| `sprites/mdltex.bin` | 人物模型贴图集 / Player model texture atlas | CS16-NOKIA（tazhibramazanov） |
+| `sprites/bot_ct.raw`、`sprites/bot_t.raw` | 机器人阵营贴图 / Bot faction sprites | CS16-NOKIA（tazhibramazanov） |
 
 ### 1.2 武器与投掷物模型 / Weapon & grenade models
 | 文件 / File | 内容 / Content | 来源 / Source |
 |---|---|---|
-| `sprites/w_c4.m3` | C4 炸药模型 / C4 bomb model | 洛迦 Java 版 / Luojia Java CS |
-| `sprites/w_flashbang.m3` | 闪光弹模型 / Flashbang model | 洛迦 Java 版 / Luojia Java CS |
-| `sprites/w_hegrenade.m3` | 高爆手雷模型 / HE grenade model | 洛迦 Java 版 / Luojia Java CS |
-| `sprites/vm.raw`、`sprites/vm_anim.raw`、`sprites/guns.raw` | 第一人称手持枪模型 / 动画 / 枪械剪影 | 洛迦 Java 版 / Luojia Java CS |
+| `sprites/w_c4.m3` | C4 炸药模型 / C4 bomb model | CS16-NOKIA（tazhibramazanov） |
+| `sprites/w_flashbang.m3` | 闪光弹模型 / Flashbang model | CS16-NOKIA（tazhibramazanov） |
+| `sprites/w_hegrenade.m3` | 高爆手雷模型 / HE grenade model | CS16-NOKIA（tazhibramazanov） |
+| `sprites/vm.raw`、`sprites/vm_anim.raw`、`sprites/guns.raw` | 第一人称手持枪模型 / 动画 / 枪械剪影 | CS16-NOKIA（tazhibramazanov） |
 
 ### 1.3 音效 / Sound effects
 | 文件 / File | 内容 / Content | 来源 / Source |
 |---|---|---|
-| `sprites/snd.raw` | 枪声、脚步、换弹、受伤、阵亡、弹着点等采样包 / Gunfire, footsteps, reload, hurt, death, impact samples | 自原版 CS 音源提取并经 `tools/mk_snd.py` 重新打包；采样原始版权归 Valve，音源整理参照洛迦 Java 版 |
+| `sprites/snd.raw` | 枪声、脚步、换弹、受伤、阵亡、弹着点等采样包 / Gunfire, footsteps, reload, hurt, death, impact samples | 自原版 CS 音源提取，经 `tools/mk_snd.py` 重新打包；采样原始版权归 Valve，采样整理与打包格式参照 CS16-NOKIA |
 
 ### 1.4 备注 / Notes
-- 本项目**未复制**该 Java 版的引擎代码；引擎（光栅、碰撞、移动、AI、HUD、菜单）为本项目用 C 语言重新编写。
-- No engine code from the Java port is copied; the engine (rasterizer, collision, movement, AI, HUD, menu) is rewritten in C for this project.
+- 本项目**未复制** CS16-NOKIA 的引擎代码；WM 版引擎（光栅、碰撞、移动、AI、HUD、菜单）为本项目用 C 语言重新编写。
+- No engine code from CS16-NOKIA is copied; the WM engine (rasterizer, collision, movement, AI, HUD, menu) is rewritten in C for this project.
 - 如原作者对模型 / 贴图 / 音效的二次分发有明确限制，公开打包前应先取得授权；未获授权时，仓库只公开源码，成品素材由使用者自备。
-- If the original authors restrict redistribution of models / textures / sounds, obtain permission before bundling; otherwise publish source only and let users supply assets themselves.
+- If the original author restricts redistribution of models / textures / sounds, obtain permission before bundling; otherwise publish source only and let users supply assets themselves.
 
 ---
 
@@ -74,8 +80,8 @@ The following assets are reused from that public Java/J2ME port; copyright of th
 ## 四、待补充项（发布前请核对）
 ## 4. To fill in before release
 
-- [ ] 洛迦 Java 版原作者署名 / 项目链接（如有公开仓库地址，请补到第 1 节）
-- [ ] 各第三方素材对应的原始许可（MIT / GPL / CC-BY / 保留所有权利 等）
+- [x] 上游诺基亚版署名与仓库链接（见第 1 节：tazhibramazanov / cs16-NOKIA）
+- [ ] 核对 CS16-NOKIA 仓库当前 LICENSE（MIT / GPL / 保留所有权利），按其条款确认模型与格式可否二次分发
 - [ ] 如使用了其他作者的贴图、图标、音效，逐条补到上方对应表格
 - [ ] 确认成品包内是否实际附带了第三方模型；未获授权则从 Release 包中移除
 
@@ -88,7 +94,7 @@ The following assets are reused from that public Java/J2ME port; copyright of th
    Repo holds source, tools, docs and self-made material only; commercial / third-party models and sounds are not committed.
 2. 成品完整包与补丁包放在 GitHub **Release** 附件，不塞进 Git 仓库主体。
    Full and patch builds are attached to a GitHub **Release**, not committed into the repo body.
-3. 对外说明里写清：引擎原创，模型 / 音效部分沿用 Java 版，原版资源版权归 Valve。
-   State clearly: original engine; models/sounds partly from the Java port; original assets © Valve.
+3. 对外说明里写清：引擎原创，模型 / 音效部分沿用 CS16-NOKIA，原版资源版权归 Valve。
+   State clearly: original engine; models/sounds partly from CS16-NOKIA; original assets © Valve.
 
 > （注：部分内容由豆包 AI 生成）
