@@ -175,5 +175,3 @@ The original engine source and tools in this repository are released under the t
 本仓库内原创引擎源码与工具的使用条款见 [LICENSE](LICENSE)。
 Third-party assets are NOT covered by this license; see THIRD_PARTY_NOTICES.md.
 第三方素材不受本许可覆盖，详见 THIRD_PARTY_NOTICES.md。
-
-> （注：部分内容由豆包 AI 生成）

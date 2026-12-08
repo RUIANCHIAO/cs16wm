@@ -96,5 +96,3 @@ The following assets are reused from that public port (meshes, animations, textu
    Full and patch builds are attached to a GitHub **Release**, not committed into the repo body.
 3. 对外说明里写清：引擎原创，模型 / 音效部分沿用 CS16-NOKIA，原版资源版权归 Valve。
    State clearly: original engine; models/sounds partly from CS16-NOKIA; original assets © Valve.
-
-> （注：部分内容由豆包 AI 生成）

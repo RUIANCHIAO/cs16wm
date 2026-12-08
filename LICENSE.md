@@ -33,4 +33,4 @@ Third-party and Valve copyrighted assets (player/weapon models, sounds,
 textures, maps) are NOT covered; see THIRD_PARTY_NOTICES.md. Do not
 redistribute them with this project without the corresponding permission.
 
-> （注：部分内容由豆包 AI 生成）
+Copyright (c) 2026 RUIANCHIAO
