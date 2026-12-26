@@ -92,8 +92,8 @@ bash build_ce.sh /tmp/ceNNN      # 产物在 /tmp/ceNNN/src/*.exe
 
 ### Introduction
 This project is a Counter-Strike 1.6 port targeting legacy Windows Mobile handheld devices.
-**The game engine is a rewritten C codebase (software rasterizer, collision, movement, AI, HUD, menu).**
-Player models, weapon models, some sound effects and textures are reused from the public Nokia J2ME port [CS16-NOKIA](https://github.com/tazhibramazanov/cs16-NOKIA) (author tazhibramazanov, E52/E72 Symbian S60 devices). Most multiplayer maps were imported by the author from original BSP files, trimmed, and re-optimized for low-end QVGA devices.
+**The game engine is a rewritten C codebase (software rasterizer, collision, movement, AI, HUD, menu).** 
+Most multiplayer maps were imported by the author from original BSP files, trimmed, and re-optimized for low-end QVGA devices.
 
 > This is a frozen baseline. Further framerate optimization and the GPU backend are left to follow-up maintainers.
 
