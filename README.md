@@ -165,7 +165,6 @@ bash build_ce.sh /tmp/ceNNN      # outputs to /tmp/ceNNN/src/*.exe
 ### Assets & Copyright (read before release)
 See **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** for the full attribution list.
 - Engine C code, conversion tools, self-made font bitmaps and UI images are original to this project and released under the LICENSE in this repo.
-- Player / weapon models, some sound effects and textures are reused from the public Nokia J2ME port CS16-NOKIA (tazhibramazanov); copyright belongs to the original authors, as listed.
 - Original game assets (maps, models, sounds, textures) are copyright **Valve**. **This repository publishes engine source and tools only; no Valve commercial assets are bundled. To run the built product, supply legitimately owned original assets yourself.**
 
 ---
